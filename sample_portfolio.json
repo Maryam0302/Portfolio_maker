@@ -1,0 +1,33 @@
+{
+  "name": "Alex Example",
+  "title": "Python student",
+  "intro": "I am learning Python and I like turning small ideas into working programs.",
+  "about": "I have covered variables, conditions, loops, functions, data structures, file handling and error handling.\n\nI am now building projects to practise these topics.",
+  "email": "alex@example.com",
+  "location": "Your City, Country",
+  "accent": "#1F5C99",
+  "skills": [
+    {"name": "Python", "level": 70},
+    {"name": "Dictionaries and lists", "level": 75},
+    {"name": "File handling", "level": 60}
+  ],
+  "projects": [
+    {
+      "title": "Number Guessing Game",
+      "description": "A console game where the player has limited tries to guess a number.",
+      "tools": ["Python", "random module"],
+      "category": "Game",
+      "link": ""
+    },
+    {
+      "title": "Contact Book",
+      "description": "Stores names and phone numbers in a dictionary and saves them to a file.",
+      "tools": ["Python", "File handling"],
+      "category": "Utility",
+      "link": ""
+    }
+  ],
+  "links": [
+    {"label": "GitHub", "url": "https://github.com/your-username"}
+  ]
+}
